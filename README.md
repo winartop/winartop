@@ -1,57 +1,87 @@
-<h1 align="center">Hi 👋, I'm Winarto</h1>
-<h3 align="center">A passionate software enginner from Indonesia</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=winartop&label=Profile%20views&color=0e75b6&style=flat" alt="winartop" /> </p>
+# Hi, I'm Winarto 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=winartop" alt="winartop" /></a> </p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Camunda+BPM+%7C+RabbitMQ+%7C+PostgreSQL;6%2B+years+building+enterprise+systems)](https://git.io/typing-svg)
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-winarto15-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/winarto15)
+[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:winartop01@gmail.com)
+![Location](https://img.shields.io/badge/Based_in-Indonesia-success?style=for-the-badge)
 
-* 🔭 I’m currently working on **Task Allocation**
+</div>
 
-* 🌱 I’m currently learning **Spring boot, Camunda, Kafka and RabbitMQ**
+---
 
-* 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/winarto15/](https://www.linkedin.com/in/winarto15/)
+### 🧑‍💻 About me
 
-* 💬 Ask me about **Spring boot, Vue Js**
+I'm a **Backend Software Engineer** with 6+ years of experience building enterprise applications in the Indonesian multifinance industry.
 
-* 📫 How to reach me **winartop01@gmail.com**
+- 🏦 Building **Loan Origination** and **Task Allocation** systems used across branches nationwide
+- ⚙️ Modeling credit workflows with **Camunda BPMN** and integrating core systems through REST APIs
+- 🧪 Writing unit tests and keeping quality gates green with **JUnit, Mockito, and SonarCloud**
+- 🌱 Currently exploring **multi-tenant SaaS architecture**, **AWS**, and **TypeScript**
 
-* 📄 Know about my experiences [https://www.linkedin.com/in/winarto15/](https://www.linkedin.com/in/winarto15/)
+---
 
-* ⚡ Fun fact **I think I am Funny**
+### 🛠️ Tech stack
 
-🔗 &nbsp; **Connect with me**
-<p align="left">
-<a href="https://www.linkedin.com/in/winarto15/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gautamkrishnar" height="30" width="40" /></a>
-<a href="https://www.instagram.com/winarto15/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gautamkrishnar" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,rabbitmq,kafka,docker,kubernetes,gcp,jenkins,git,github,vue,js&perline=7" alt="Tech stack" />
+  </a>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> 
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> 
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> 
-<a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> 
-<a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> 
-<a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a>
+| Area | Tools |
+|---|---|
+| **Backend** | Java, Spring Boot (Web, Data JPA, Security), REST API, OpenFeign, MapStruct |
+| **Workflow & Messaging** | Camunda BPM 7, RabbitMQ, Kafka |
+| **Database** | PostgreSQL, Oracle Database, Flyway, Redis |
+| **Security** | Keycloak (OAuth2 / OIDC), Spring Security |
+| **Quality** | JUnit 5, Mockito, JaCoCo, SonarCloud, Snyk |
+| **DevOps** | Docker, Kubernetes (GKE), Argo CD, Jenkins, GitHub Actions |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=winartop&show_icons=true&locale=en&layout=compact" alt="winartop" /></p>
+---
 
-<p>&nbsp; <img align="center" src="https://github-readme-stats.vercel.app/api?username=winartop&show_icons=true&locale=en" alt="winartop" /></p>
+### 💼 Experience
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=winartop&" alt="winartop" /></p>
+<details open>
+<summary><b>PT BFI Finance Indonesia</b> · Software Engineer · 2022 – present</summary>
+<br>
+
+- Develop the **Loan Origination System**: lead processing, customer checks, field survey, operation, and go-live workflows
+- Build Spring Boot services orchestrated by **Camunda BPM**, with configuration-driven workflow steps per product
+- Integrate with internal and external systems (core financing, credit bureau, document management, Keycloak SSO)
+- Develop the **Task Allocation** application that replaced spreadsheet-based task distribution and SLA monitoring
+- Manage schema changes with **Flyway** and deploy to **GKE** through CI/CD
+
+</details>
+
+<details>
+<summary><b>PT Adira Dinamika Multi Finance</b> · Programmer · 2020 – 2022</summary>
+<br>
+
+- Built internal finance, treasury, and operational applications with **Spring MVC**, **Oracle Database**, and **PostgreSQL**
+- Wrote stored procedures, REST APIs, Kafka consumers, and **JasperReports** reports
+- Deployed applications through **Jenkins** and administered **Oracle WebLogic Server**
+
+</details>
+
+> 🔒 Most of my professional work lives in private company repositories.
+> The pinned projects below are personal projects that demonstrate the backend patterns I use.
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=winartop&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winartop&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
+</p>
+
+---
+
+<div align="center">
+
+💬 **Open to backend engineering opportunities. Feel free to reach out!**
+
+</div>

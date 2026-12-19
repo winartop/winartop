@@ -2,11 +2,12 @@
 
 # Hi, I'm Winarto 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Camunda+BPM+%7C+RabbitMQ+%7C+PostgreSQL;6%2B+years+building+enterprise+systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8970E7&center=true&vCenter=true&width=900&height=40&lines=Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;Camunda+BPM+%7C+RabbitMQ+%7C+PostgreSQL;6%2B+years+building+enterprise+systems)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-winarto15-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/winarto15)
-[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:winartop01@gmail.com)
-![Location](https://img.shields.io/badge/Based_in-Indonesia-success?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-winarto15-6d4fd8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1b1b20)](https://www.linkedin.com/in/winarto15)
+[![Email](https://img.shields.io/badge/Email-Contact_me-6d4fd8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1b1b20)](mailto:winartop01@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-winartop.github.io%2Fhome-6d4fd8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1b1b20)](https://winartop.github.io/home/)
+![Location](https://img.shields.io/badge/Based_in-Indonesia-6d4fd8?style=for-the-badge&labelColor=1b1b20)
 
 </div>
 
@@ -16,7 +17,9 @@
 
 I'm a **Backend Software Engineer** with 6+ years of experience building enterprise applications in the Indonesian multifinance industry.
 
-- 🏦 Building **Loan Origination** and **Task Allocation** systems used across branches nationwide
+- 🏦 Building the **Loan Origination System (LOS)** used by BFI Finance branches nationwide, handling tens of thousands of applications every month
+- ⏱️ Platform results: survey time **nearly halved**, credit decision time **cut by ~60%**, expired applications **eliminated**, and audit verification from **days to same day**
+- 📋 Also building the **Task Allocation** system that replaced spreadsheet-based distribution
 - ⚙️ Modeling credit workflows with **Camunda BPMN** and integrating core systems through REST APIs
 - 🧪 Writing unit tests and keeping quality gates green with **JUnit, Mockito, and SonarCloud**
 - 🌱 Currently exploring **multi-tenant SaaS architecture**, **AWS**, and **TypeScript**
@@ -48,9 +51,10 @@ I'm a **Backend Software Engineer** with 6+ years of experience building enterpr
 <summary><b>PT BFI Finance Indonesia</b> · Software Engineer · 2022 – present</summary>
 <br>
 
-- Develop the **Loan Origination System**: lead processing, customer checks, field survey, operation, and go-live workflows
+- Develop the **Loan Origination System**: lead processing, customer checks, field survey, operation, and go-live workflows, serving hundreds of field and branch users, with volume growing **tens of times** after moving from the legacy platform
 - Build Spring Boot services orchestrated by **Camunda BPM**, with configuration-driven workflow steps per product
 - Integrate with internal and external systems (core financing, credit bureau, document management, Keycloak SSO)
+- Deliver e-KYC pre-filling, digital contract signing, and automatic go-live triggers to the loan management system
 - Develop the **Task Allocation** application that replaced spreadsheet-based task distribution and SLA monitoring
 - Manage schema changes with **Flyway** and deploy to **GKE** through CI/CD
 
@@ -74,8 +78,8 @@ I'm a **Backend Software Engineer** with 6+ years of experience building enterpr
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=winartop&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winartop&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=winartop&show_icons=true&hide_border=true&bg_color=1b1b20&title_color=a590f5&icon_color=a590f5&ring_color=a590f5&text_color=f2f2f5&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winartop&layout=compact&hide_border=true&bg_color=1b1b20&title_color=a590f5&icon_color=a590f5&ring_color=a590f5&text_color=f2f2f5&langs_count=6" alt="Top languages" />
 </p>
 
 ---
